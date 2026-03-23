@@ -1,0 +1,156 @@
+/* Home page container */
+#home {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* full screen height */
+    overflow: hidden;
+}
+
+/* Full-screen image */
+.full-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* makes image cover entire container */
+    z-index: 1;
+}
+
+/* Overlay for text and buttons */
+#home .overlay {
+    position: relative;
+    z-index: 2; /* put overlay on top of image */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+
+}
+
+/* Welcome text */
+#home .welcome {
+    font-size: 36px;
+    font-weight: bolder;
+    color: #ff6f91;
+    margin-bottom: 30px;
+}
+
+/* Buttons on home page */
+#home .btn {
+    padding: 18px 35px;
+    font-size: 20px;
+    border-radius: 35px;
+    margin: 15px;
+}
+/* Fonts */
+body {
+    margin: 0;
+    font-family: 'Comic Neue', cursive;
+    text-align: center;
+    background: linear-gradient(to bottom, #ffefba, #ffffff); /* soft pastel gradient */
+}
+
+/* Containers */
+.container {
+    padding: 50px;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.container.active {
+    display: block;
+    opacity: 1;
+}
+
+/* Headings */
+h2 {
+    color: #ff6f91;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    background-color: #ff9ff3;
+    color: #2d3436;
+    border: none;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+    transform: scale(1.1) rotate(-2deg);
+    box-shadow: 0 8px 14px rgba(0,0,0,0.2);
+}
+
+/* Back button */
+.back-btn {
+    background-color: #feca57;
+}
+
+.back-btn:hover {
+    background-color: #ff9f43;
+}
+
+/* Story / verse buttons special */
+.story-btn {
+    background-color: #48dbfb;
+}
+
+.story-btn:hover {
+    background-color: #1dd1a1;
+}
+
+.verse-btn {
+    background-color: #ff6b6b;
+}
+
+.verse-btn:hover {
+    background-color: #ee5253;
+}
+
+/* Content boxes */
+.content {
+    margin-top: 20px;
+    padding: 25px;
+    background-color: #ffeaa7;
+    border-radius: 25px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    font-size: 18px;
+    color: #2d3436;
+}
+
+/* Image */
+.castle-img {
+    width: 400px;
+    border-radius: 25px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Welcome text */
+.welcome {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff6f91;
+    margin: 20px 0;
+}
+
+/* Floating animation for image */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}

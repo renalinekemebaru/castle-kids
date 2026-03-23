@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Castle Kids Bible</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="home" class="container active">
+    <img src="child.png" alt="Castle Kids" class="full-image">
+    <div class="overlay">
+        <p class="welcome">Welcome to Castle Kids Bible! 🌈</p>
+        <button class="btn" onclick="goTo('stories')">📖 Bible Stories</button>
+        <button class="btn" onclick="goTo('verses')">📜 Bible Verses</button>
+    </div>
+</div>
+
+    <!-- STORIES PAGE -->
+    <div id="stories" class="container">
+        <h2>📖 Bible Stories</h2>
+
+        <button class="btn story-btn" onclick="showStory('adam')">Adam and Eve</button>
+        <button class="btn story-btn" onclick="showStory('noah')">Noah's Ark</button>
+
+        <div id="storyContent" class="content"></div>
+
+        <button class="btn back-btn" onclick="goTo('home')">⬅ Back</button>
+    </div>
+
+    <!-- VERSES PAGE -->
+    <div id="verses" class="container">
+        <h2>📜 Bible Verses</h2>
+
+        <button class="btn verse-btn" onclick="showVerse(1)">Genesis 1:1</button>
+        <button class="btn verse-btn" onclick="showVerse(2)">Genesis 1:2</button>
+
+        <div id="verseContent" class="content"></div>
+
+        <button class="btn back-btn" onclick="goTo('home')">⬅ Back</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
